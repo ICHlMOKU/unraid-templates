@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>Hi, I'm Armin (ICHlMOKU). I make Dishstash, a recipe app you run on your own server: save recipes from Instagram, TikTok, YouTube and any website, cook hands-free and share grocery lists with family. Found a problem or have an idea? Open an issue on GitHub.</Profile>
+  <Icon>https://raw.githubusercontent.com/ICHlMOKU/dishstash/main/app/assets/icon.png</Icon>
+  <WebPage>https://github.com/ICHlMOKU/dishstash</WebPage>
+</CommunityApplications>
